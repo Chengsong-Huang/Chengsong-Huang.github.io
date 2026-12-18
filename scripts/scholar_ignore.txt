@@ -1,0 +1,3 @@
+# Google Scholar entries that should NOT be reported as missing from the homepage
+# (split clusters, [CITATION] stubs, entries that aren't the user's papers, ...).
+# One title or arXiv id per line; matching ignores case and punctuation.
